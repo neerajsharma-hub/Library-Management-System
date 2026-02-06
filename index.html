@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Library Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage">
+  <h1>📚 Library Login</h1>
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- MAIN PAGE -->
+<div id="mainPage" style="display:none;">
+  <h1>📚 Library Management System</h1>
+  <button onclick="toggleMode()">🌙 Dark/Light Mode</button>
+
+  <!-- DASHBOARD -->
+  <div id="dashboard">
+    <h3>Total Books: <span id="total">0</span></h3>
+    <h3>Issued Books: <span id="issued">0</span></h3>
+    <h3>Available: <span id="available">0</span></h3>
+  </div>
+
+  <input type="text" id="bookName" placeholder="Enter book name">
+  <button onclick="addBook()">Add Book</button>
+
+  <br><br>
+  <input type="text" id="search" placeholder="Search book..." onkeyup="searchBook()">
+
+  <ul id="bookList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
